@@ -1,0 +1,27 @@
+[
+  {
+    "title": "[Demo] Issue #01: Sample log anomaly",
+    "body": "**Context**\n- Auto-generated demo issue 1\n- Use this to test your log analyzer → GitHub mapping\n\n**Symptoms**\n- Intermittent errors in service `svc-2`\n- Example message: \"Event 1 exceeded latency threshold\"\n\n**Acceptance Criteria**\n- Detect in logs\n- Classify severity and category\n- Suggest remediation",
+    "labels": ["demo", "log-analysis", "triage"]
+  },
+  {
+    "title": "[Demo] Issue #02: Database connection pool exhausted",
+    "body": "**Context**\n- Auto-generated demo issue 2\n- Use this to test your log analyzer → GitHub mapping\n\n**Symptoms**\n- Database connection pool exhausted errors\n- Service `orders-svc` failing\n- Example message: \"Database connection pool exhausted\"\n\n**Acceptance Criteria**\n- Detect in logs\n- Classify severity and category\n- Suggest remediation",
+    "labels": ["demo", "log-analysis", "database", "critical"]
+  },
+  {
+    "title": "[Demo] Issue #03: Authentication failures",
+    "body": "**Context**\n- Auto-generated demo issue 3\n- Use this to test your log analyzer → GitHub mapping\n\n**Symptoms**\n- Multiple authentication failures\n- Service `auth-svc` reporting errors\n- Example message: \"Authentication failed for user\"\n\n**Acceptance Criteria**\n- Detect in logs\n- Classify severity and category\n- Suggest remediation",
+    "labels": ["demo", "log-analysis", "security", "auth"]
+  },
+  {
+    "title": "[Demo] Issue #04: Memory leak in payment service",
+    "body": "**Context**\n- Auto-generated demo issue 4\n- Use this to test your log analyzer → GitHub mapping\n\n**Symptoms**\n- Memory usage increasing over time\n- Service `payment-svc` performance degradation\n- Example message: \"OutOfMemoryError in payment processing\"\n\n**Acceptance Criteria**\n- Detect in logs\n- Classify severity and category\n- Suggest remediation",
+    "labels": ["demo", "log-analysis", "memory", "performance"]
+  },
+  {
+    "title": "[Demo] Issue #05: API rate limiting errors",
+    "body": "**Context**\n- Auto-generated demo issue 5\n- Use this to test your log analyzer → GitHub mapping\n\n**Symptoms**\n- Rate limiting errors from external APIs\n- Service `api-gateway` throttling requests\n- Example message: \"Rate limit exceeded for API endpoint\"\n\n**Acceptance Criteria**\n- Detect in logs\n- Classify severity and category\n- Suggest remediation",
+    "labels": ["demo", "log-analysis", "api", "rate-limit"]
+  }
+]
